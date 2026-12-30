@@ -1,0 +1,289 @@
+<resources>
+    <string name="app_name">Waygate</string>
+    <string name="xposed_description">Cross-app jump guard &amp; default handler manager: live intent capture, block/ask/reroute rules, picker takeover, and direct external links</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_search">Search</string>
+    <string name="action_close_search">Close search</string>
+    <string name="action_more">More</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_add_rule">New Rule</string>
+
+    <!-- Bottom Navigation & Settings Page -->
+    <string name="nav_timeline">Activity</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_settings">Settings</string>
+    <string name="title_tab_rules">Guard Rules</string>
+    <string name="title_tab_settings">Settings</string>
+    <string name="settings_section_core">Protection</string>
+    <string name="settings_section_capture">Capture</string>
+    <string name="settings_section_tools">Other</string>
+    <string name="settings_status_active_title">Active</string>
+    <string name="settings_status_degraded_title">Compatibility Mode</string>
+    <string name="settings_status_inactive_title">Not Active</string>
+    <string name="settings_status_active_sub">v%1$s · %2$d rule(s)</string>
+    <string name="settings_status_degraded_sub">Fast block only · Tap for details</string>
+    <string name="settings_status_inactive_sub">Enable System Framework in LSPosed and reboot</string>
+    <string name="settings_version_title">About</string>
+    <string name="about_tagline">Cross-app jump guard &amp; default handler manager</string>
+    <string name="about_github_title">GitHub Repository</string>
+    <string name="about_status_title">Status &amp; Diagnostics</string>
+    <string name="about_status_sub_active">Active · %1$d/4 hooks OK</string>
+    <string name="about_status_sub_paused">Guard off · %1$d/4 hooks OK</string>
+    <string name="about_status_sub_degraded">Compatibility mode · Tap for details</string>
+    <string name="about_status_sub_inactive">Not active · Tap for details</string>
+    <string name="about_repo_copied">Repository URL copied</string>
+    <string name="about_open_repo_failed">No browser found; repository URL copied</string>
+    <string name="settings_theme_color_title">Theme color</string>
+    <string name="theme_color_dynamic">Dynamic color</string>
+    <string name="theme_color_dynamic_desc">Follow system wallpaper</string>
+    <string name="theme_color_presets_label">Color presets</string>
+    <string name="theme_preset_blue">Blue</string>
+    <string name="theme_preset_green">Green</string>
+    <string name="theme_preset_violet">Violet</string>
+    <string name="theme_preset_amber">Amber</string>
+    <string name="theme_preset_rose">Rose</string>
+    <string name="theme_preset_monochrome">Monochrome</string>
+    <string name="status_row_framework">Framework Hook</string>
+    <string name="status_row_stage1">Ask, Reroute &amp; Direct Links</string>
+    <string name="status_row_stage2">Fast Block</string>
+    <string name="status_row_chooser">Chooser Expansion</string>
+    <string name="status_scope_note">Scope: System Framework (system) only</string>
+    <string name="jump_rule_preview_prefix">Scope: %1$s</string>
+    <string name="jump_rule_edit_preview">Will save: %1$s</string>
+
+    <!-- Module Status & Diagnostics -->
+    <string name="status_inactive_banner">Module inactive · Enable in LSPosed (System Framework) and reboot</string>
+    <string name="status_degraded_banner">Compatibility mode · Block works, Ask &amp; Reroute unavailable</string>
+    <string name="status_details_action">Details</string>
+    <string name="status_dialog_title">Module Status</string>
+    <string name="status_dialog_body">Version: %1$s\n\nFramework Hook: %2$s\nStage 1 (Ask / Reroute / Unwrap): %3$s\nStage 2 (Fast Block): %4$s\nChooser Priority Flatten: %5$s\n\nRequired LSPosed scope: System Framework (system) only.</string>
+    <string name="status_state_ok">Active</string>
+    <string name="status_state_inactive">Not active (reboot required)</string>
+    <string name="status_state_unavailable">Unavailable</string>
+    <string name="menu_module_status">Module Status</string>
+    <string name="action_diagnostics">Diagnostics</string>
+    <string name="action_copy_diagnostics">Copy diagnostics</string>
+    <string name="diag_preview_title">Diagnostics Preview</string>
+    <string name="diag_preview_disclaimer">Basic redaction applied. Please review before sharing.</string>
+    <string name="diag_include_events_title">Include recent jumps</string>
+    <string name="diag_include_events_desc">Includes last %1$d event(s) (with package names)</string>
+    <string name="diag_include_events_omitted">Environment, hook status &amp; errors only</string>
+    <string name="diag_include_events_empty">No cross-app jumps captured yet</string>
+    <string name="toast_diagnostics_copied">Diagnostics copied</string>
+
+    <!-- Backup & Debug -->
+    <string name="settings_section_backup">Backup</string>
+    <string name="backup_export_title">Export Rules</string>
+    <string name="backup_export_desc">Save rules as JSON</string>
+    <string name="backup_import_title">Import Rules</string>
+    <string name="backup_import_desc">Merge or replace from JSON</string>
+    <string name="backup_import_preview_title">Import Backup</string>
+    <string name="backup_import_preview_msg">Found %1$d rule(s): %2$d new, %3$d existing.</string>
+    <string name="backup_import_skipped_note">Skipped %1$d incompatible rule(s).</string>
+    <string name="backup_action_merge">Merge</string>
+    <string name="backup_action_replace">Replace</string>
+    <string name="backup_toast_export_ok">Backup exported</string>
+    <string name="backup_toast_export_failed">Export failed</string>
+    <string name="backup_toast_import_invalid">Invalid backup file</string>
+    <string name="backup_toast_import_merged">Merged %1$d new rule(s)</string>
+    <string name="backup_toast_import_replaced">Replaced with %1$d rule(s)</string>
+    <string name="switch_debug_log_title">Debug Log</string>
+    <string name="switch_debug_log_desc">Write verbose hook logs to logcat</string>
+
+    <!-- Jump Guard / Timeline & Rules -->
+    <string name="title_jump_guard">Waygate</string>
+    <string name="tab_jump_timeline">Timeline %d</string>
+    <string name="tab_jump_rules">Rules %d</string>
+    <string name="filter_all">All</string>
+    <string name="filter_blocked">Blocked</string>
+    <string name="filter_asked">Asked</string>
+    <string name="filter_rerouted">Rerouted</string>
+    <string name="filter_scheme">Schemes</string>
+    <string name="jump_date_today">Today</string>
+    <string name="jump_date_yesterday">Yesterday</string>
+    <string name="jump_date_unknown">Earlier</string>
+    <string name="filter_web">Web</string>
+    <string name="status_jump_allowed">Allowed</string>
+    <string name="status_jump_blocked">Blocked</string>
+    <string name="status_jump_asked">Asked</string>
+    <string name="status_jump_rerouted">Rerouted</string>
+    <string name="format_jump_summary">%1$d captured · %2$d blocked · %3$d asked · %4$d rerouted</string>
+    <string name="jump_summary_paused">Monitor paused · Rules still active</string>
+    <string name="jump_summary_disabled">Guard off · All jumps pass through</string>
+    <string name="jump_summary_enable_action">Turn on</string>
+    <string name="jump_summary_resume_action">Resume</string>
+    <string name="jump_empty_timeline_title">No cross-app jumps captured yet</string>
+    <string name="jump_empty_timeline_sub">Open a link or jump from another app, or tap the top-right menu → Test Jump to try it right now.</string>
+    <string name="jump_empty_filter_title">No matching events</string>
+    <string name="jump_empty_filter_sub">Try switching filter chips above.</string>
+    <string name="jump_empty_rules_title">No guard rules yet</string>
+    <string name="jump_empty_rules_sub">Tap any captured event in Timeline to block, ask, or reroute it with one tap.</string>
+    <string name="jump_empty_rules_filter_title">No matching rules</string>
+    <string name="jump_empty_rules_filter_sub">Try another category or clear your search query.</string>
+
+    <!-- Settings Switches -->
+    <string name="menu_jump_settings">Settings</string>
+    <string name="switch_jump_guard_title">Master Switch</string>
+    <string name="switch_jump_guard_desc">Pass through all jumps when off</string>
+    <string name="switch_jump_monitor_title">Record Jumps</string>
+    <string name="switch_jump_monitor_desc">Keep recent 200 entries in memory</string>
+    <string name="switch_jump_toast_title">Block Toast</string>
+    <string name="switch_jump_toast_desc">Show brief notice when blocked</string>
+    <string name="jump_unwrap_short_title">Direct Links</string>
+    <string name="jump_unwrap_short_desc">Skip Zhihu, CoolApk, Weibo &amp; QQ redirects</string>
+    <string name="switch_jump_noise_title">Fold Launch Noise</string>
+    <string name="switch_jump_noise_desc">Hide plain launches &amp; system hops</string>
+
+    <!-- Menus & Actions -->
+    <string name="menu_jump_test">Test Jump</string>
+    <string name="menu_jump_stats">Top Jumpers</string>
+    <string name="menu_jump_clear">Clear Timeline</string>
+    <string name="menu_jump_add_domain_rule">New Domain / Keyword Rule</string>
+    <string name="menu_jump_clear_rules">Clear All Rules</string>
+    <string name="jump_clear_rules_title">Clear all guard rules?</string>
+    <string name="jump_clear_rules_msg">Removes all %1$d rules. You can export a backup in Settings first.</string>
+    <string name="jump_clear_rules_confirm">Clear All</string>
+    <string name="jump_toast_rules_cleared">All rules cleared</string>
+    <string name="jump_toast_rule_added">Rule saved and active immediately</string>
+    <string name="jump_toast_rule_removed">Rule removed</string>
+    <string name="jump_toast_uri_copied">Copied URI to clipboard</string>
+    <string name="jump_toast_detail_copied">Copied details to clipboard</string>
+    <string name="jump_toast_cleared">Timeline cleared</string>
+
+    <!-- Test Jump & Stats -->
+    <string name="jump_test_title">Trigger a Test Cross-App Jump</string>
+    <string name="jump_test_picker_result">Received result: %1$s</string>
+    <string name="jump_test_picker_canceled">Picker canceled (no selection)</string>
+    <string name="jump_stats_title">Top Cross-App Jumpers</string>
+    <string name="jump_stats_empty">No jump records captured yet.</string>
+    <string name="jump_stats_row">%1$s · %2$d jumps (%3$d blocked)</string>
+
+    <!-- Rule Badges & Labels -->
+    <string name="jump_rule_badge_block">BLOCK</string>
+    <string name="jump_rule_badge_reroute">REROUTE</string>
+    <string name="jump_rule_badge_ask">ASK</string>
+    <string name="jump_rule_badge_allow">ALLOW</string>
+    <string name="jump_rule_any_app">Any App</string>
+    <string name="jump_rule_web_links">Web links (http/https)</string>
+    <string name="jump_rule_downgrade_tag">Downgrade → GET_CONTENT</string>
+    <string name="jump_action_label_pick_images">Photo Picker (PICK_IMAGES)</string>
+    <string name="jump_action_label_open_document">File Picker (OPEN_DOCUMENT)</string>
+    <string name="jump_mime_non_image">Non-image files</string>
+    <string name="jump_rule_cat_web">Web &amp; Domains</string>
+    <string name="jump_rule_cat_web_chip">Web %1$d</string>
+    <string name="jump_rule_cat_picker_file">Pickers &amp; Files</string>
+    <string name="jump_rule_cat_picker_file_chip">Files %1$d</string>
+    <string name="jump_rule_cat_apk">APK Install</string>
+    <string name="jump_rule_cat_apk_chip">APK %1$d</string>
+    <string name="jump_rule_cat_scheme">Deep-link Schemes</string>
+    <string name="jump_rule_cat_scheme_chip">Schemes %1$d</string>
+    <string name="jump_rule_cat_app_jump">App-to-App Jumps</string>
+    <string name="jump_rule_cat_app_jump_chip">Apps %1$d</string>
+    <string name="jump_rule_filter_disabled">Disabled %1$d</string>
+
+    <!-- Search & Scope & Editor -->
+    <string name="jump_search_events_hint">Search apps, domains, schemes or packages…</string>
+    <string name="jump_search_rules_hint">Search rules, apps, domains or schemes…</string>
+    <string name="jump_inspector_protected_hint">System-protected core path. Blocking and rerouting are disabled for safety.</string>
+    <string name="jump_scope_label">Scope</string>
+    <string name="jump_scope_caller_only">%1$s only</string>
+    <string name="jump_scope_global">Global (all apps)</string>
+    <string name="jump_scope_pick_caller">Specific source app…</string>
+    <string name="jump_scope_change_caller">Change</string>
+    <string name="jump_scope_caller_dropdown">%1$s Only ▾</string>
+    <string name="jump_caller_picker_title">Choose source app</string>
+    <string name="jump_caller_picker_search_hint">Search app name or package</string>
+    <string name="jump_caller_picker_empty">No matching apps found</string>
+    <string name="jump_domain_action_label">Action</string>
+    <string name="jump_domain_action_reroute_short">Reroute</string>
+    <string name="jump_domain_action_ask_short">Ask</string>
+    <string name="jump_domain_action_block_short">Block</string>
+    <string name="jump_domain_action_allow_short">Allow</string>
+    <string name="jump_domain_btn_next_target">Choose target app</string>
+    <string name="jump_domain_btn_save">Save rule</string>
+    <string name="jump_add_domain_title">Domain or URL Keyword</string>
+    <string name="jump_add_domain_hint">e.g. github.com, bilibili.com, /video/</string>
+    <string name="jump_add_domain_empty">Please enter a domain or keyword</string>
+    <string name="jump_rule_edit_title">Manage Rule</string>
+    <string name="jump_rule_pattern_label">Domain / Keyword</string>
+    <string name="jump_rule_match_pattern">Match %1$s</string>
+    <string name="jump_rule_target_label">Reroute Target</string>
+    <string name="jump_rule_global_installer_block_denied">Global blocking of System Package Installer is disabled; choose a source app or use Ask/Reroute</string>
+
+    <!-- Reroute Picker & Inspector -->
+    <string name="jump_reroute_picker_title">Choose target app</string>
+    <string name="jump_reroute_no_candidates">No other installed apps can handle this intent</string>
+    <string name="jump_reroute_entries_expand">%1$d entries ▾</string>
+    <string name="jump_reroute_entries_collapse">%1$d entries ▴</string>
+    <string name="jump_reroute_entry_default">App default (auto)</string>
+    <string name="jump_reroute_entry_default_desc">Let %1$s pick its default activity</string>
+    <string name="jump_reroute_chooser_label">System App Chooser</string>
+    <string name="jump_reroute_chooser_short">System Chooser</string>
+    <string name="jump_reroute_more_count">More (+%1$d)</string>
+    <string name="jump_vendor_xiaomi">Xiaomi</string>
+    <string name="jump_vendor_system">System</string>
+    <string name="jump_action_copy_uri">Copy URI</string>
+    <string name="jump_action_ask_pair_short">Ask Every Time</string>
+    <string name="jump_inspector_action_block">Block</string>
+    <string name="jump_inspector_mode_domain">Domain %1$s</string>
+    <string name="jump_inspector_mode_scheme">Scheme %1$s://</string>
+    <string name="jump_inspector_mode_all_web">All Web Links</string>
+    <string name="jump_inspector_mode_pair">Whole App Pair</string>
+    <string name="jump_sheet_detail_btn">Details</string>
+    <string name="jump_sheet_remove_rule">Remove Rule</string>
+    <string name="jump_sheet_detail_title">Intent Details</string>
+    <string name="jump_sheet_copy_detail">Copy Details</string>
+
+    <!-- Ask Activity -->
+    <string name="jump_ask_sheet_title">Cross-App Jump Request</string>
+    <string name="jump_ask_subtitle">%1$s wants to open %2$s</string>
+    <string name="jump_ask_allow_once">Allow Once</string>
+    <string name="jump_ask_deny_once">Deny</string>
+    <string name="jump_ask_detail_expand">Intent Details ▾</string>
+    <string name="jump_ask_detail_collapse">Hide Details ▴</string>
+    <string name="jump_ask_reroute_short">Reroute…</string>
+    <string name="jump_ask_block_forever_short">Block Forever</string>
+    <string name="jump_ask_timeout_toast">Jump confirmation timed out and was canceled</string>
+
+    <!-- Defaults & Grid Options -->
+    <string name="grid_opt_web">Web</string>
+    <string name="grid_opt_pick_image">Photos</string>
+    <string name="grid_opt_pick_file">Files</string>
+    <string name="grid_opt_apk">Install APK</string>
+    <string name="grid_opt_settings">Settings</string>
+    <string name="grid_opt_store">App Store</string>
+    <string name="jump_default_kind_image">Pick Images</string>
+    <string name="jump_default_kind_file">Pick Files</string>
+    <string name="jump_default_kind_apk">Install APK</string>
+    <string name="jump_default_global_title">Global Default</string>
+    <string name="jump_default_add_app">Add app override</string>
+    <string name="jump_default_system">System Default</string>
+    <string name="jump_default_follow_named">Follow · %1$s</string>
+    <string name="jump_default_keep_original">Keep Original</string>
+    <string name="jump_default_ask_chooser">Choose Each Time</string>
+    <string name="jump_default_ask_dialog">Ask Every Time</string>
+    <string name="jump_default_blocked">Blocked</string>
+    <string name="jump_default_strip_apps_only">%1$d app(s)</string>
+    <string name="jump_default_strip_with_extra">%1$s · +%2$d</string>
+
+    <!-- Event Summaries -->
+    <string name="jump_desc_open_file">Open file</string>
+    <string name="jump_desc_open_ext">Open %1$s file</string>
+    <string name="jump_desc_pick_folder">Pick folder</string>
+    <string name="jump_desc_save_file">Save file</string>
+    <string name="jump_desc_share">Share</string>
+    <string name="jump_desc_store">App Store</string>
+    <string name="jump_desc_app_detail">App info</string>
+    <string name="jump_desc_choose_app">Choose app</string>
+    <string name="jump_desc_launch">Open app</string>
+    <string name="jump_desc_opened_by">Opened by %1$s</string>
+    <string name="jump_desc_rerouted_to">Rerouted to %1$s</string>
+    <string name="jump_desc_blocked_target">Blocked · %1$s</string>
+    <string name="jump_desc_asked_target">Asked · %1$s</string>
+    <string name="jump_desc_repeat_suffix">%1$s · %2$d×</string>
+</resources>

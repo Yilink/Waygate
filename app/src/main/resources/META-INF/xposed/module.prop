@@ -1,0 +1,10 @@
+id=io.github.yilink.waygate
+name=Waygate
+version=1.0.0
+versionCode=1
+author=Yilink
+description=跨应用跳转守门与默认打开方式管理：实时抓包、拦截询问、改道分流与外链直达
+minApiVersion=101
+targetApiVersion=102
+staticScope=true
+autoHotReload=false

@@ -1,0 +1,124 @@
+<resources>
+    <style name="Theme.Waygate" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md3_seed_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/md3_seed_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md3_seed_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/md3_seed_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md3_seed_on_secondary_container</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Waygate.Translucent" parent="Theme.Waygate">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="Widget.Waygate.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/colorSecondaryContainer</item>
+    </style>
+
+    <!-- 6 套内置 Material 3 浅色预设主题覆层（关闭壁纸动态取色时生效） -->
+    <style name="ThemeOverlay.Waygate.Blue" parent="">
+        <item name="colorPrimary">#2F67D8</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DCE6FF</item>
+        <item name="colorOnPrimaryContainer">#0A1F4D</item>
+        <item name="colorSecondary">#535E78</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#DFE5F5</item>
+        <item name="colorOnSecondaryContainer">#172033</item>
+        <item name="colorSurface">#F8F9FD</item>
+        <item name="colorSurfaceContainer">#EEF1F7</item>
+        <item name="colorSurfaceContainerHigh">#E7EBF3</item>
+        <item name="colorSurfaceContainerHighest">#E0E5EE</item>
+        <item name="colorOutlineVariant">#C4C6D0</item>
+    </style>
+
+    <style name="ThemeOverlay.Waygate.Green" parent="">
+        <item name="colorPrimary">#1E6B45</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#CBEFD8</item>
+        <item name="colorOnPrimaryContainer">#002111</item>
+        <item name="colorSecondary">#4D6355</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#D7E9DC</item>
+        <item name="colorOnSecondaryContainer">#0D2016</item>
+        <item name="colorSurface">#F6FAF7</item>
+        <item name="colorSurfaceContainer">#EBF1EC</item>
+        <item name="colorSurfaceContainerHigh">#E4ECE6</item>
+        <item name="colorSurfaceContainerHighest">#DDE6DF</item>
+        <item name="colorOutlineVariant">#C0C9C2</item>
+    </style>
+
+    <style name="ThemeOverlay.Waygate.Violet" parent="">
+        <item name="colorPrimary">#6750A4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EADDFF</item>
+        <item name="colorOnPrimaryContainer">#21005D</item>
+        <item name="colorSecondary">#625B71</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E8DEF8</item>
+        <item name="colorOnSecondaryContainer">#1D192B</item>
+        <item name="colorSurface">#FEF7FF</item>
+        <item name="colorSurfaceContainer">#F3EDF7</item>
+        <item name="colorSurfaceContainerHigh">#ECE6F0</item>
+        <item name="colorSurfaceContainerHighest">#E6E0E9</item>
+        <item name="colorOutlineVariant">#CAC4D0</item>
+    </style>
+
+    <style name="ThemeOverlay.Waygate.Amber" parent="">
+        <item name="colorPrimary">#9B4A08</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFDCBE</item>
+        <item name="colorOnPrimaryContainer">#321300</item>
+        <item name="colorSecondary">#745845</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#F8DFCD</item>
+        <item name="colorOnSecondaryContainer">#2A170A</item>
+        <item name="colorSurface">#FFF8F4</item>
+        <item name="colorSurfaceContainer">#F7EFE9</item>
+        <item name="colorSurfaceContainerHigh">#F1E8E1</item>
+        <item name="colorSurfaceContainerHighest">#EBE1DA</item>
+        <item name="colorOutlineVariant">#D5C3B6</item>
+    </style>
+
+    <style name="ThemeOverlay.Waygate.Rose" parent="">
+        <item name="colorPrimary">#B02A55</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFD9E2</item>
+        <item name="colorOnPrimaryContainer">#3E001A</item>
+        <item name="colorSecondary">#74565F</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#F9DCE3</item>
+        <item name="colorOnSecondaryContainer">#2B151C</item>
+        <item name="colorSurface">#FFF8F8</item>
+        <item name="colorSurfaceContainer">#F8EEF0</item>
+        <item name="colorSurfaceContainerHigh">#F2E7E9</item>
+        <item name="colorSurfaceContainerHighest">#ECE0E3</item>
+        <item name="colorOutlineVariant">#D5C2C6</item>
+    </style>
+
+    <style name="ThemeOverlay.Waygate.Monochrome" parent="">
+        <item name="colorPrimary">#242424</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E4E4E4</item>
+        <item name="colorOnPrimaryContainer">#121212</item>
+        <item name="colorSecondary">#5E5E5E</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#E6E6E6</item>
+        <item name="colorOnSecondaryContainer">#1B1B1B</item>
+        <item name="colorSurface">#F9F9F9</item>
+        <item name="colorSurfaceContainer">#EFEFEF</item>
+        <item name="colorSurfaceContainerHigh">#E9E9E9</item>
+        <item name="colorSurfaceContainerHighest">#E2E2E2</item>
+        <item name="colorOutlineVariant">#C7C7C7</item>
+    </style>
+</resources>

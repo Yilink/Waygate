@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="-1.0"
+        android:translateY="-2.5">
+        <!-- 45-degree architectural prism gate (cleanly detached, zero overlap) -->
+        <path
+            android:fillAlpha="0.38"
+            android:fillColor="#000000"
+            android:pathData="M43.45,35.20 Q43.85,34.80 44.41,34.80 L50.77,34.80 Q54.03,34.80 51.73,37.10 L37.10,51.73 Q34.80,54.03 34.80,50.77 L34.80,44.41 Q34.80,43.85 35.20,43.45 Z" />
+        <!-- Active deflected route -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M43,74.5 V59.49 A6.0,6.0 0 0,1 44.76,55.24 L49.74,50.26 A6.0,6.0 0 0,1 53.99,48.5 H66"
+            android:strokeWidth="8.2"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round" />
+        <!-- 45-degree swallowtail sculpted arrowhead -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M62.6,38.4 C62.0,37.0 63.6,35.8 64.8,36.8 L75.3,47.1 C76.2,47.9 76.2,49.1 75.3,49.9 L64.8,60.2 C63.6,61.2 62.0,60.0 62.6,58.6 Q65.6,48.5 62.6,38.4 Z" />
+    </group>
+</vector>

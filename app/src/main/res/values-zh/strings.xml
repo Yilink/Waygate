@@ -1,0 +1,289 @@
+<resources>
+    <string name="app_name">Waygate</string>
+    <string name="xposed_description">跨应用跳转守门与默认打开方式管理：实时抓包、拦截询问、改道分流、接管选图/文件与外链直达</string>
+
+    <!-- 通用操作 -->
+    <string name="action_back">返回</string>
+    <string name="action_search">搜索</string>
+    <string name="action_close_search">关闭搜索</string>
+    <string name="action_more">更多</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_got_it">知道了</string>
+    <string name="action_add_rule">新建规则</string>
+
+    <!-- 底部导航与设置页 -->
+    <string name="nav_timeline">记录</string>
+    <string name="nav_rules">规则</string>
+    <string name="nav_settings">设置</string>
+    <string name="title_tab_rules">守门规则</string>
+    <string name="title_tab_settings">设置</string>
+    <string name="settings_section_core">守门</string>
+    <string name="settings_section_capture">记录</string>
+    <string name="settings_section_tools">其他</string>
+    <string name="settings_status_active_title">运行中</string>
+    <string name="settings_status_degraded_title">兼容模式</string>
+    <string name="settings_status_inactive_title">未激活</string>
+    <string name="settings_status_active_sub">v%1$s · %2$d 条规则</string>
+    <string name="settings_status_degraded_sub">仅拦截可用 · 点击查看详情</string>
+    <string name="settings_status_inactive_sub">在 LSPosed 勾选「系统框架」后重启</string>
+    <string name="settings_version_title">关于</string>
+    <string name="about_tagline">跨应用跳转守门与默认打开方式管理</string>
+    <string name="about_github_title">GitHub 仓库</string>
+    <string name="about_status_title">运行状态与诊断</string>
+    <string name="about_status_sub_active">运行中 · %1$d/4 项正常</string>
+    <string name="about_status_sub_paused">守门已停用 · %1$d/4 项正常</string>
+    <string name="about_status_sub_degraded">兼容模式 · 点击查看详情</string>
+    <string name="about_status_sub_inactive">未激活 · 点击查看详情</string>
+    <string name="about_repo_copied">已复制仓库地址</string>
+    <string name="about_open_repo_failed">未找到可用浏览器，已复制仓库地址</string>
+    <string name="settings_theme_color_title">主题色</string>
+    <string name="theme_color_dynamic">动态取色</string>
+    <string name="theme_color_dynamic_desc">跟随系统壁纸自动配色</string>
+    <string name="theme_color_presets_label">内置配色</string>
+    <string name="theme_preset_blue">默认蓝</string>
+    <string name="theme_preset_green">翡翠绿</string>
+    <string name="theme_preset_violet">紫罗兰</string>
+    <string name="theme_preset_amber">落日橙</string>
+    <string name="theme_preset_rose">珊瑚红</string>
+    <string name="theme_preset_monochrome">石墨灰</string>
+    <string name="status_row_framework">框架连接</string>
+    <string name="status_row_stage1">询问、改道与外链直达</string>
+    <string name="status_row_stage2">快速拦截</string>
+    <string name="status_row_chooser">选择器展开</string>
+    <string name="status_scope_note">作用域仅需勾选「系统框架 (system)」</string>
+    <string name="jump_rule_preview_prefix">生效范围：%1$s</string>
+    <string name="jump_rule_edit_preview">将保存为：%1$s</string>
+
+    <!-- 模块状态与诊断 -->
+    <string name="status_inactive_banner">模块未激活 · 请在 LSPosed 勾选「系统框架」后重启</string>
+    <string name="status_degraded_banner">兼容降级模式 · 拦截正常，询问与改道暂不可用</string>
+    <string name="status_details_action">查看状态</string>
+    <string name="status_dialog_title">运行状态</string>
+    <string name="status_dialog_body">版本：%1$s\n\n框架连接：%2$s\n阶段一（询问 / 改道 / 外链直达）：%3$s\n阶段二（快速拦截）：%4$s\n选择器展开（Priority 展平）：%5$s\n\n所需 LSPosed 作用域：仅勾选「系统框架 (system)」。</string>
+    <string name="status_state_ok">正常</string>
+    <string name="status_state_inactive">未生效（请激活并重启）</string>
+    <string name="status_state_unavailable">未挂接</string>
+    <string name="menu_module_status">运行状态</string>
+    <string name="action_diagnostics">诊断信息</string>
+    <string name="action_copy_diagnostics">复制诊断信息</string>
+    <string name="diag_preview_title">诊断信息预览</string>
+    <string name="diag_preview_disclaimer">已做基础脱敏，公开提交前请自行检查确认</string>
+    <string name="diag_include_events_title">附带最近跳转记录</string>
+    <string name="diag_include_events_desc">包含最近 %1$d 条记录（含应用包名）</string>
+    <string name="diag_include_events_omitted">仅包含环境、Hook 状态与异常摘要</string>
+    <string name="diag_include_events_empty">当前暂无捕获的跳转记录</string>
+    <string name="toast_diagnostics_copied">已复制诊断信息</string>
+
+    <!-- 备份与调试 -->
+    <string name="settings_section_backup">备份</string>
+    <string name="backup_export_title">导出规则</string>
+    <string name="backup_export_desc">导出为 JSON 文件</string>
+    <string name="backup_import_title">导入规则</string>
+    <string name="backup_import_desc">合并或覆盖现有规则</string>
+    <string name="backup_import_preview_title">导入备份</string>
+    <string name="backup_import_preview_msg">识别到 %1$d 条规则（新增 %2$d 条，重复 %3$d 条）。</string>
+    <string name="backup_import_skipped_note">已跳过 %1$d 条不兼容规则。</string>
+    <string name="backup_action_merge">合并</string>
+    <string name="backup_action_replace">覆盖</string>
+    <string name="backup_toast_export_ok">已导出备份</string>
+    <string name="backup_toast_export_failed">导出失败</string>
+    <string name="backup_toast_import_invalid">无法识别该备份文件</string>
+    <string name="backup_toast_import_merged">已合并 %1$d 条新规则</string>
+    <string name="backup_toast_import_replaced">已覆盖为 %1$d 条规则</string>
+    <string name="switch_debug_log_title">调试日志</string>
+    <string name="switch_debug_log_desc">输出详细日志到 logcat</string>
+
+    <!-- 抓包与规则 -->
+    <string name="title_jump_guard">Waygate</string>
+    <string name="tab_jump_timeline">实时抓包 %d</string>
+    <string name="tab_jump_rules">守门规则 %d</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_blocked">已拦截</string>
+    <string name="filter_asked">已询问</string>
+    <string name="filter_rerouted">已改道</string>
+    <string name="filter_scheme">协议</string>
+    <string name="jump_date_today">今天</string>
+    <string name="jump_date_yesterday">昨天</string>
+    <string name="jump_date_unknown">更早</string>
+    <string name="filter_web">网页</string>
+    <string name="status_jump_allowed">放行</string>
+    <string name="status_jump_blocked">已拦截</string>
+    <string name="status_jump_asked">已询问</string>
+    <string name="status_jump_rerouted">已改道</string>
+    <string name="format_jump_summary">已捕获 %1$d 次 · 拦截 %2$d · 询问 %3$d · 改道 %4$d</string>
+    <string name="jump_summary_paused">已暂停抓包 · 已有规则仍生效</string>
+    <string name="jump_summary_disabled">守门员已停用 · 全部跳转直通放行</string>
+    <string name="jump_summary_enable_action">开启</string>
+    <string name="jump_summary_resume_action">恢复</string>
+    <string name="jump_empty_timeline_title">暂无跨应用跳转记录</string>
+    <string name="jump_empty_timeline_sub">去其他应用点开链接或触发跳转，或者点击右上角「测试跳转」立刻体验抓包与拦截。</string>
+    <string name="jump_empty_filter_title">当前筛选下没有记录</string>
+    <string name="jump_empty_filter_sub">试试切换上方的筛选条件。</string>
+    <string name="jump_empty_rules_title">还没有守门规则</string>
+    <string name="jump_empty_rules_sub">在「实时抓包」中点击任意一条跳转记录，即可一键拦截、询问或改道。</string>
+    <string name="jump_empty_rules_filter_title">没有匹配的规则</string>
+    <string name="jump_empty_rules_filter_sub">试试切换分类筛选或清空搜索词。</string>
+
+    <!-- 设置开关 -->
+    <string name="menu_jump_settings">设置</string>
+    <string name="switch_jump_guard_title">守门总开关</string>
+    <string name="switch_jump_guard_desc">关闭后所有跳转直接放行</string>
+    <string name="switch_jump_monitor_title">记录跳转</string>
+    <string name="switch_jump_monitor_desc">内存中保留最近 200 条</string>
+    <string name="switch_jump_toast_title">拦截提示</string>
+    <string name="switch_jump_toast_desc">拦截时弹出短提示</string>
+    <string name="jump_unwrap_short_title">外链直达</string>
+    <string name="jump_unwrap_short_desc">跳过知乎、酷安、微博等中转页</string>
+    <string name="switch_jump_noise_title">折叠常规启动</string>
+    <string name="switch_jump_noise_desc">隐藏桌面启动与系统调度</string>
+
+    <!-- 菜单与操作 -->
+    <string name="menu_jump_test">测试跳转</string>
+    <string name="menu_jump_stats">乱跳排行榜</string>
+    <string name="menu_jump_clear">清空抓包记录</string>
+    <string name="menu_jump_add_domain_rule">新建域名/关键词规则</string>
+    <string name="menu_jump_clear_rules">清空全部规则</string>
+    <string name="jump_clear_rules_title">清空全部守门规则？</string>
+    <string name="jump_clear_rules_msg">将删除全部 %1$d 条守门规则。建议先在「设置」中导出备份。</string>
+    <string name="jump_clear_rules_confirm">确认清空</string>
+    <string name="jump_toast_rules_cleared">已清空全部守门规则</string>
+    <string name="jump_toast_rule_added">规则已保存并实时生效</string>
+    <string name="jump_toast_rule_removed">已移除该规则</string>
+    <string name="jump_toast_uri_copied">已复制 URI 到剪贴板</string>
+    <string name="jump_toast_detail_copied">已复制详情到剪贴板</string>
+    <string name="jump_toast_cleared">已清空抓包记录</string>
+
+    <!-- 测试与统计 -->
+    <string name="jump_test_title">触发一次测试跨应用跳转</string>
+    <string name="jump_test_picker_result">成功收到返回 URI：%1$s</string>
+    <string name="jump_test_picker_canceled">已取消选择（无返回）</string>
+    <string name="jump_stats_title">跨应用跳转排行榜</string>
+    <string name="jump_stats_empty">还没有捕获到跳转记录。</string>
+    <string name="jump_stats_row">%1$s · 发起 %2$d 次（拦截 %3$d）</string>
+
+    <!-- 规则标签与分类 -->
+    <string name="jump_rule_badge_block">拦截</string>
+    <string name="jump_rule_badge_reroute">改道</string>
+    <string name="jump_rule_badge_ask">询问</string>
+    <string name="jump_rule_badge_allow">放行</string>
+    <string name="jump_rule_any_app">任意应用</string>
+    <string name="jump_rule_web_links">网页链接 (http/https)</string>
+    <string name="jump_rule_downgrade_tag">降级 → GET_CONTENT</string>
+    <string name="jump_action_label_pick_images">系统选图器 (PICK_IMAGES)</string>
+    <string name="jump_action_label_open_document">文件选择器 (OPEN_DOCUMENT)</string>
+    <string name="jump_mime_non_image">非图片文件</string>
+    <string name="jump_rule_cat_web">网站与域名</string>
+    <string name="jump_rule_cat_web_chip">网站 %1$d</string>
+    <string name="jump_rule_cat_picker_file">选图与文件</string>
+    <string name="jump_rule_cat_picker_file_chip">选图/文件 %1$d</string>
+    <string name="jump_rule_cat_apk">安装包 (APK)</string>
+    <string name="jump_rule_cat_apk_chip">安装包 %1$d</string>
+    <string name="jump_rule_cat_scheme">深链协议</string>
+    <string name="jump_rule_cat_scheme_chip">协议 %1$d</string>
+    <string name="jump_rule_cat_app_jump">应用间跳转</string>
+    <string name="jump_rule_cat_app_jump_chip">应用 %1$d</string>
+    <string name="jump_rule_filter_disabled">已停用 %1$d</string>
+
+    <!-- 搜索、范围与编辑 -->
+    <string name="jump_search_events_hint">搜索应用、域名、协议或包名…</string>
+    <string name="jump_search_rules_hint">搜索规则、应用、域名或协议…</string>
+    <string name="jump_inspector_protected_hint">该路径属于系统核心保护组件，为避免锁死系统不支持拦截或改道。</string>
+    <string name="jump_scope_label">生效范围</string>
+    <string name="jump_scope_caller_only">仅限 %1$s</string>
+    <string name="jump_scope_global">全局生效</string>
+    <string name="jump_scope_pick_caller">指定来源应用…</string>
+    <string name="jump_scope_change_caller">更换</string>
+    <string name="jump_scope_caller_dropdown">仅限 %1$s ▾</string>
+    <string name="jump_caller_picker_title">选择来源应用</string>
+    <string name="jump_caller_picker_search_hint">搜索应用名称或包名</string>
+    <string name="jump_caller_picker_empty">未找到匹配的应用</string>
+    <string name="jump_domain_action_label">处置方式</string>
+    <string name="jump_domain_action_reroute_short">改道打开</string>
+    <string name="jump_domain_action_ask_short">每次询问</string>
+    <string name="jump_domain_action_block_short">直接拦截</string>
+    <string name="jump_domain_action_allow_short">原样放行</string>
+    <string name="jump_domain_btn_next_target">选择目标应用</string>
+    <string name="jump_domain_btn_save">保存规则</string>
+    <string name="jump_add_domain_title">输入域名或 URL 关键词</string>
+    <string name="jump_add_domain_hint">例如 github.com、bilibili.com、/video/</string>
+    <string name="jump_add_domain_empty">域名或关键词不能为空</string>
+    <string name="jump_rule_edit_title">管理规则</string>
+    <string name="jump_rule_pattern_label">匹配域名 / 关键词</string>
+    <string name="jump_rule_match_pattern">匹配 %1$s</string>
+    <string name="jump_rule_target_label">改道目标</string>
+    <string name="jump_rule_global_installer_block_denied">不允许对系统安装器设置全局拦截，请指定来源应用或改用询问/改道</string>
+
+    <!-- 改道选择与详情 -->
+    <string name="jump_reroute_picker_title">选择改道目标应用</string>
+    <string name="jump_reroute_no_candidates">没有找到其他可处理该 Intent 的已安装应用</string>
+    <string name="jump_reroute_entries_expand">%1$d 个入口 ▾</string>
+    <string name="jump_reroute_entries_collapse">%1$d 个入口 ▴</string>
+    <string name="jump_reroute_entry_default">应用默认（自动匹配）</string>
+    <string name="jump_reroute_entry_default_desc">交由 %1$s 按默认入口处理</string>
+    <string name="jump_reroute_chooser_label">弹出应用选择器</string>
+    <string name="jump_reroute_chooser_short">系统选择器</string>
+    <string name="jump_reroute_more_count">更多 (+%1$d)</string>
+    <string name="jump_vendor_xiaomi">小米</string>
+    <string name="jump_vendor_system">系统</string>
+    <string name="jump_action_copy_uri">复制 URI</string>
+    <string name="jump_action_ask_pair_short">每次询问</string>
+    <string name="jump_inspector_action_block">禁止打开</string>
+    <string name="jump_inspector_mode_domain">域名 %1$s</string>
+    <string name="jump_inspector_mode_scheme">协议 %1$s://</string>
+    <string name="jump_inspector_mode_all_web">全部网页</string>
+    <string name="jump_inspector_mode_pair">整个应用对</string>
+    <string name="jump_sheet_detail_btn">详情</string>
+    <string name="jump_sheet_remove_rule">解除规则</string>
+    <string name="jump_sheet_detail_title">Intent 详情</string>
+    <string name="jump_sheet_copy_detail">复制详情</string>
+
+    <!-- 询问弹窗 -->
+    <string name="jump_ask_sheet_title">跨应用跳转询问</string>
+    <string name="jump_ask_subtitle">%1$s 想跳转到 %2$s</string>
+    <string name="jump_ask_allow_once">仅本次放行</string>
+    <string name="jump_ask_deny_once">拒绝</string>
+    <string name="jump_ask_detail_expand">Intent 详情 ▾</string>
+    <string name="jump_ask_detail_collapse">收起详情 ▴</string>
+    <string name="jump_ask_reroute_short">改道打开…</string>
+    <string name="jump_ask_block_forever_short">永久拦截</string>
+    <string name="jump_ask_timeout_toast">跳转询问已超时并取消</string>
+
+    <!-- 默认应用与网格选项 -->
+    <string name="grid_opt_web">网页</string>
+    <string name="grid_opt_pick_image">选图片</string>
+    <string name="grid_opt_pick_file">选文件</string>
+    <string name="grid_opt_apk">装 APK</string>
+    <string name="grid_opt_settings">系统设置</string>
+    <string name="grid_opt_store">应用商店</string>
+    <string name="jump_default_kind_image">选择图片</string>
+    <string name="jump_default_kind_file">选择文件</string>
+    <string name="jump_default_kind_apk">安装应用包</string>
+    <string name="jump_default_global_title">全局默认应用</string>
+    <string name="jump_default_add_app">添加应用单独设置</string>
+    <string name="jump_default_system">系统默认</string>
+    <string name="jump_default_follow_named">跟随 · %1$s</string>
+    <string name="jump_default_keep_original">保持原样</string>
+    <string name="jump_default_ask_chooser">每次选择</string>
+    <string name="jump_default_ask_dialog">每次询问</string>
+    <string name="jump_default_blocked">已禁止</string>
+    <string name="jump_default_strip_apps_only">%1$d 个应用</string>
+    <string name="jump_default_strip_with_extra">%1$s · +%2$d</string>
+
+    <!-- 事件摘要 -->
+    <string name="jump_desc_open_file">打开文件</string>
+    <string name="jump_desc_open_ext">打开 %1$s 文件</string>
+    <string name="jump_desc_pick_folder">选择文件夹</string>
+    <string name="jump_desc_save_file">保存文件</string>
+    <string name="jump_desc_share">分享内容</string>
+    <string name="jump_desc_store">应用商店</string>
+    <string name="jump_desc_app_detail">应用信息</string>
+    <string name="jump_desc_choose_app">选择打开方式</string>
+    <string name="jump_desc_launch">打开应用</string>
+    <string name="jump_desc_opened_by">由 %1$s 打开</string>
+    <string name="jump_desc_rerouted_to">改道至 %1$s</string>
+    <string name="jump_desc_blocked_target">已拦截 · %1$s</string>
+    <string name="jump_desc_asked_target">弹窗询问 · %1$s</string>
+    <string name="jump_desc_repeat_suffix">%1$s · %2$d 次</string>
+</resources>
