@@ -9,7 +9,7 @@
 
 **Control default handlers & cross-app jumps on Android 12+**
 
-Picker takeover · Domain routing · Jump guard · Direct external links
+Picker takeover · Domain routing · Jump guard
 
 <p>
   <a href="https://github.com/Yilink/Waygate/releases"><img src="https://img.shields.io/github/v/release/Yilink/Waygate?label=Release&color=0066E6" alt="Release"></a>
@@ -38,15 +38,27 @@ Override **Photo / File Pickers** (and optionally the **APK Installer**) globall
 - **Expand the chooser**: Restore hidden third-party galleries and file managers into the system chooser when you prefer choosing each time.
 - **Per-app exemption**: Set apps that rely on native SAF directory access to **Keep Original** without affecting other apps.
 
+<p align="center">
+  <img src="docs/screenshots/compare_file_picker.png" width="560" alt="Before (System Files) vs After (MT Manager)">
+  <br>
+  <sub>Before (System Files) → After (MT Manager)</sub>
+</p>
+
 ### 2. Route by source app & domain
 Decide which app handles cross-app links and custom schemes:
-- **Route domains to clients or browsers**: e.g., `Grok · linux.do → FluxDO`, `Google · accounts.google.com → Kiwi Browser`, `QQ · y.music.163.com → NetEase Cloud Music`.
-- **Unwrap locked-in browser schemes**: e.g., `Super XiaoAi · mibrowser:// → Via` automatically extracts and opens the underlying web URL.
+- **Route domains to clients or browsers**: e.g., `y.music.163.com` in QQ → NetEase Cloud Music, `accounts.google.com` in Google → Kiwi Browser, `linux.do` in Grok → FluxDO.
+- **Unwrap locked-in browser schemes**: e.g., `mibrowser://` in Super XiaoAi → Via automatically extracts and opens the underlying web URL.
 - **Pick a specific Activity**: When a target app exposes multiple entry points, route straight to the one you want.
 
 ### 3. Skip redirect pages & block unwanted launches
 - **Direct external links**: 21 built-in rules (Zhihu, CoolApk, Weibo, WeChat, etc.) skip "leaving app" interstitials and pass the real URL straight into your routing rules, without affecting logins or payment callbacks.
 - **Ask / Block**: Prompt before unwanted app-to-app jumps or drop them silently. Blocking launches that expect a result automatically returns a canceled state so the calling app never gets stuck loading.
+
+<p align="center">
+  <img src="docs/screenshots/compare_unwrap.png" width="560" alt="Skip redirect warning interstitial and open target page directly">
+  <br>
+  <sub>Before (Redirect interstitial) → After (Direct target page)</sub>
+</p>
 
 ### 4. Configure straight from Timeline — no regex needed
 No package names or complex rules to write. Tap any captured jump in **Timeline**, pick the scope, condition, and target app — changes apply immediately without rebooting.
@@ -56,21 +68,23 @@ No package names or complex rules to write. Tap any captured jump in **Timeline*
 ## Highlights
 
 - **System Framework (`system`) only**: Never injects into regular apps — zero per-app memory overhead and avoids in-process Xposed injection checks.
-- **Offline & under 2 MB**: Only requests `QUERY_ALL_PACKAGES` to list installed apps (no internet or storage permissions); jump history stays in RAM only; JSON rule export/import supported.
+- **Offline & APK under 2 MB**: Only requests `QUERY_ALL_PACKAGES` to list installed apps (no internet or storage permissions); jump history stays in RAM only; JSON rule export/import supported.
 - **Material 3 UI**: Light/Dark themes, 6 built-in color presets, and Android 12+ Dynamic Color.
+
+---
+
+## Requirements
+
+- **OS**: Android 12 – 16 (tested on HyperOS; expected to work on other standard AOSP-based ROMs — feedback with diagnostics welcome)
+- **Framework**: LSPosed (requires LibXposed API 101+; legacy LSPosed 1.9.2 is not supported)
 
 ---
 
 ## Usage
 
-- **OS**: Android 12 – 16 (tested on HyperOS; expected to work on other standard AOSP-based ROMs — feedback with diagnostics welcome)
-- **Framework**: LSPosed with LibXposed API 101+ (e.g., JingMatrix LSPosed; legacy LSPosed 1.9.2 / API 93 is not supported)
-
-1. Download and install the APK from [Releases](https://github.com/Yilink/Waygate/releases).
-2. Enable Waygate in LSPosed Manager with scope set to **System Framework (`system`) only**.
-3. **Reboot** your device.
-4. Open Waygate → **Settings** and confirm the status shows **Active**.
-5. Switch to **Timeline**, trigger any jump (or tap top-right menu → **Test Jump**), and tap an entry to create a rule.
+1. Install the APK from [Releases](https://github.com/Yilink/Waygate/releases), enable Waygate in LSPosed, and select **System Framework (`system`) only**.
+2. **Reboot** your device and open Waygate to confirm it shows **Active**.
+3. Switch to **Timeline** and tap any captured jump (or **Test Jump** in the menu) to start adding rules.
 
 > Note: Waygate only governs cross-app launches (not in-app WebViews or intra-app navigation). Launchers, SystemUI, permission dialogs, and other critical system components are protected against blocking.
 
